@@ -2,6 +2,50 @@
 
 JRTActivityIndicator, is a class that allows you to present a view that is an activity indicator.
 
+**Example**
+```objc
+ JRTActivityIndicator *activityIndicator = [JRTActivityIndicator new];
+ [activityIndicator show];
+ ...
+ [activityIndicator hide];
+```
+===
+## Use
+
+#### -show
+
+```objc
+- (void)show;
+```
+Presents the activity indicator with the default settings, this is animated in full screen with default message and activating network activity.
+
+#### -showWithMessage:
+```objc
+- (void)showWithMessage:(NSString *)message;
+```
+Presents animated the activity indicator in full screen with custom message and activating network activity.
+
+- **message** Text to be submitted in the activity indicator explaining the action that is taking place.
+
+#### -showInView:animated:network:message:
+```objc
+- (void)showInView:(UIView *)view animated:(BOOL)animated network:(BOOL)network message:(NSString *)message;
+```
+Presents the activity indicator with custom parameters.
+ 
+- **view** view containing the activity indicator.
+- **animated** Boolean that determines whether the activity indicator is presented animated.
+- **network** Boolean that determines whether the network activity indicator will be activated.
+- **message** Text to be submitted in the activity indicator explaining the action that is taking place.
+
+#### -hide
+```objc
+- (void)hide;
+```
+This method removes the indicator activity presented.
+
+===
+
 ## Configuration
 
 The class is ready to use with default settings, but you can configure a new view that is presented as indicator activity and can also set the display mode in the call to the methods of presentation.
